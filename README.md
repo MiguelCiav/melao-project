@@ -4,7 +4,7 @@
 Melao es una plataforma social exclusiva para estudiantes de Aplicaciones con la Tecnología Internet (ATI) de la Universidad Central de Venezuela, Facultad de Ciencias, Escuela de Computación. 
 Conéctate con tus compañeros, comparte experiencias y mantente al día con lo que sucede en la comunidad ATI.
 
-Este proyecto nace de la iniciativa del grupo docente de Aplicaciones con la Tecnología Internet para que los estudiantes desarrollen una aplicación web que cumpla con los objetivos de la materia. Nuestro enfoque es la creación de una red social dinámica y fácil de usar, donde los estudiantes de ATI puedan interactuar y compartir conocimientos.
+Este proyecto nace de la iniciativa del grupo docente de Aplicaciones con la Tecnología Internet para que los estudiantes desarrollen una aplicación web que cumpla con los objetivos de la materia. Nuestro enfoque es la creación de una red social dinámica y fácil de usar, donde los estudiantes de ATI puedan interactuar y compartir sus conocimientos.
 
 ## 👥 Equipo de Desarrolladores
 
